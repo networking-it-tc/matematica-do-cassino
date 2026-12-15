@@ -1,5 +1,4 @@
 import React from 'react';
-import { Analytics } from '@vercel/analytics/react';
 import Act1_Hero from './components/Act1_Hero';
 import Act2_Revelation from './components/Act2_Revelation';
 import Act3_HouseEdge from './components/Act3_HouseEdge';
@@ -20,8 +19,6 @@ const App: React.FC = () => {
         <p className="mt-2">Lembre-se: A casa sempre vence.</p>
       </footer>
 
-      {window.location.hostname !== 'matematicadocassino.networkingit.com.br' &&
-        window.location.hostname !== 'matematica-do-cassino.tiago-tvs-mv.workers.dev' && <Analytics />}
     </main>
   );
 };
