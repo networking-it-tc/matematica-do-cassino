@@ -20,7 +20,8 @@ const App: React.FC = () => {
         <p className="mt-2">Lembre-se: A casa sempre vence.</p>
       </footer>
 
-      <Analytics />
+      {window.location.hostname !== 'matematicadocassino.networkingit.com.br' &&
+        window.location.hostname !== 'matematica-do-cassino.tiago-tvs-mv.workers.dev' && <Analytics />}
     </main>
   );
 };

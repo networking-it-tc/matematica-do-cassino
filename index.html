@@ -57,5 +57,14 @@
   <body>
     <div id="root"></div>
   <script type="module" src="/index.tsx"></script>
+<script>
+    if (window.location.hostname === 'matematicadocassino.networkingit.com.br') {
+      const beacon = document.createElement('script');
+      beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+      beacon.defer = true;
+      beacon.dataset.cfBeacon = '{"token":"bb01a88503974eb483315a49d97782f9"}';
+      document.head.appendChild(beacon);
+    }
+  </script>
 </body>
 </html>
