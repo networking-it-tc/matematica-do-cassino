@@ -4,5 +4,11 @@
   "workers_dev": true,
   "assets": {
     "directory": "./dist"
-  }
+  },
+  "routes": [
+    {
+      "pattern": "matematicadocassino.networkingit.com.br",
+      "custom_domain": true
+    }
+  ]
 }
